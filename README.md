@@ -11,7 +11,7 @@ Estructura general del proyecto
 El proyecto esta estructurado en 4 paquetes: Model que contiene la clase Repartidor implementando la interfaz Runnable, la clase base abstracta Pedido y las subclases PedidoComida, PedidoEncomienda y PedidoExpress; el paquete Interfaces que contiene las interfaces Cancelable, Despachable y Rastreable; el paquete GestorDatos que contiene la clase GestorDatos; y por ultimo, el paquete app que contiene la clase Main
 
 Instrucciones
-1- Clone el repositorio desde Github https://github.com/rodrigoflo02/DOO-II---Semana-3.git
+1- Clone el repositorio desde Github https://github.com/rodrigoflo02/DOO-II---Semana-4.git
 2- Abrir el proyecto con Intellij Idea 
 3- En menu, abrir el proyecto seleccionando la carpeta de este 
 4- Si desea modificar el codigo debe editar la informacion base de las instancias (ejemplo: pedido1 o repartidor1) en la clase Main respetando los valores  
